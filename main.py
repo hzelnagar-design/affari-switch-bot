@@ -29,4 +29,4 @@ while True:
         print(f"Trovati {len(items)} annunci")
     except Exception as e:
         print(f"Errore: {e}")
-    time.sleep(600)
+    time.sleep(180)
